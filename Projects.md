@@ -4,7 +4,7 @@ As we get closer to the workshop, initial leaders will be identified for each gr
 
 
 ### Invariants of Reductive Groups
-* Name
+* Fred Galetto
 * Name
 
 ### Algebraic Statistics
