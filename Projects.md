@@ -23,6 +23,7 @@ As we get closer to the workshop, initial leaders will be identified for each gr
 ### Toric Varieties
 * Name
 * Name
+* Karl Schwede?
 
 ### Khovanski Basis
 * Name
@@ -33,10 +34,11 @@ As we get closer to the workshop, initial leaders will be identified for each gr
 * Name
 
 ### Characteristic p, Frobenious
+* Karl Schwede
 * Name
 * Name
 
-### Multiplicatoin on Resolutions
+### Multiplication on Resolutions
 * Name
 * Name
 
