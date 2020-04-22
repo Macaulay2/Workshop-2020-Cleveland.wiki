@@ -12,7 +12,7 @@ As we get closer to the workshop, initial leaders will be identified for each gr
 * Name
 
 ### Coding Theory Computations
-* Hiram L\'opez
+* Hiram Lopez
 * Name
 
 
