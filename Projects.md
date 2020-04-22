@@ -20,7 +20,7 @@ As we get closer to the workshop, initial leaders will be identified for each gr
 * Name
 * Name
 
-### Toric Varieties
+### Toric Varieties (and Toric Vector Bundles?)
 * Gregory G. Smith
 * Name
 * Karl Schwede?
