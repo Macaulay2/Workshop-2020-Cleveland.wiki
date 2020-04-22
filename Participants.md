@@ -1,0 +1,5 @@
+* [Fred Galetto](https://math.galetto.org/)
+* [Courtney Gibbons](https://people.hamilton.edu/cgibbons/index.html)
+* [Hiram López](https://academic.csuohio.edu/h_lopez/)
+* [Branden Stone](https://people.hamilton.edu/bstone/index.html)
+

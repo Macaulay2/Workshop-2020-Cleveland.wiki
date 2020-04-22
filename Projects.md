@@ -1,0 +1,46 @@
+Welcome to the projects page.  Below is a rough division of topics for the workshop based on interests given during registration. Please add your name to the project you would like to work on. If you are interested in working on a project that is not listed, feel free to add it to the list. 
+
+As we get closer to the workshop, initial leaders will be identified for each group. At this time, groups will be able to scope out the work for the workshop and larger groups should split into smaller, more focused groups.  
+
+
+### Invariants of Reductive Groups
+* Name
+* Name
+
+### Algebraic Statistics
+* Name
+* Name
+
+### Coding Theory Computations
+* Name
+* Name
+
+
+### Simplex Method
+* Name
+* Name
+
+### Symbolic Powers
+* Name
+* Name
+
+### Toric Varieties
+* Name
+* Name
+
+### Khovanski Basis
+* Name
+* Name
+
+### Splines
+* Name
+* Name
+
+### Characteristic p, Frobenious
+* Name
+* Name
+
+### Multiplicatoin on Resolutions
+* Name
+* Name
+
