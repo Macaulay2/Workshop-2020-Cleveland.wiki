@@ -21,7 +21,7 @@ As we get closer to the workshop, initial leaders will be identified for each gr
 * Name
 
 ### Toric Varieties
-* Name
+* Gregory G. Smith
 * Name
 * Karl Schwede?
 
