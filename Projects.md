@@ -22,7 +22,7 @@ As we get closer to the workshop, initial leaders will be identified for each gr
 
 ### Toric Varieties (and Toric Vector Bundles?)
 * Gregory G. Smith
-* Name
+* Diane Maclagan
 * Karl Schwede?
 
 ### Khovanski Basis
