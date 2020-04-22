@@ -20,10 +20,6 @@ As we get closer to the workshop, initial leaders will be identified for each gr
 * Name
 * Name
 
-### Symbolic Powers
-* Name
-* Name
-
 ### Toric Varieties
 * Name
 * Name
