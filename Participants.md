@@ -3,6 +3,7 @@ _(Alphabetical order by last name)_
 * [Courtney Gibbons](https://people.hamilton.edu/cgibbons/index.html)
 * [Hiram López](https://academic.csuohio.edu/h_lopez/)
 * [Diane Maclagan](http://homepages.warwick.ac.uk/staff/D.Maclagan/)
+* [Michael Perlman](https://www3.nd.edu/~mperlman/)
 * [Gregory G. Smith](https://mast.queensu.ca/~ggsmith/)
 * [Branden Stone](https://people.hamilton.edu/bstone/index.html)
 
