@@ -5,7 +5,7 @@ As we get closer to the workshop, initial leaders will be identified for each gr
 
 ### Invariants of Reductive Groups
 * Fred Galetto
-* Name
+* Michael Perlman?
 
 ### Algebraic Statistics
 * Name
@@ -24,6 +24,7 @@ As we get closer to the workshop, initial leaders will be identified for each gr
 * Gregory G. Smith
 * Diane Maclagan
 * Karl Schwede?
+* Michael Perlman?
 
 ### Khovanski Basis
 * Name
