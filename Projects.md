@@ -33,7 +33,7 @@ As we get closer to the workshop, initial leaders will be identified for each gr
 * Name
 * Name
 
-### Characteristic p, Frobenious
+### Characteristic p, Frobenius
 * Karl Schwede
 * Name
 * Name
