@@ -8,7 +8,7 @@ As we get closer to the workshop, initial leaders will be identified for each gr
 * Michael Perlman?
 
 ### Algebraic Statistics
-* Name
+* Marc Harkonen
 * Name
 
 ### Coding Theory Computations
