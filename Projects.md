@@ -9,7 +9,7 @@ As we get closer to the workshop, initial leaders will be identified for each gr
 
 ### Algebraic Statistics
 * Marc Harkonen
-* Name
+* Kisun Lee
 
 ### Coding Theory Computations
 * Hiram Lopez
@@ -44,3 +44,6 @@ As we get closer to the workshop, initial leaders will be identified for each gr
 * Name
 * Name
 
+### Numerical Certification (alpha-theory, interval arithmetic for certifying roots of polynomial systems)
+* Kisun Lee
+* Name
