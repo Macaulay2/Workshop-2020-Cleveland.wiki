@@ -14,6 +14,7 @@ As we get closer to the workshop, initial leaders will be identified for each gr
 ### Coding Theory Computations
 * Hiram Lopez
 * Nathan Nichols
+* Delio Jaramillo
 
 
 ### Simplex Method
