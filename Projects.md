@@ -10,6 +10,7 @@ As we get closer to the workshop, initial leaders will be identified for each gr
 ### Algebraic Statistics
 * Marc Harkonen
 * Kisun Lee
+* Fatemeh Tarashi
 
 ### Coding Theory Computations
 * Hiram Lopez
