@@ -6,6 +6,7 @@ As we get closer to the workshop, initial leaders will be identified for each gr
 ### Invariants of Reductive Groups
 * Fred Galetto
 * Michael Perlman?
+* Ritvik Ramkumar
 
 ### Algebraic Statistics
 * Marc Harkonen
@@ -28,6 +29,7 @@ As we get closer to the workshop, initial leaders will be identified for each gr
 * Diane Maclagan
 * Karl Schwede?
 * Michael Perlman?
+* Ritvik Ramkumar
 
 ### Khovanski Basis
 * Name
