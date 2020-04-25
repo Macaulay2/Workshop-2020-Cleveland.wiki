@@ -6,7 +6,6 @@ As we get closer to the workshop, initial leaders will be identified for each gr
 ### Invariants of Reductive Groups
 * Fred Galetto
 * Michael Perlman?
-* Francesca Gandini
 
 ### Algebraic Statistics
 * Marc Harkonen
@@ -17,7 +16,7 @@ As we get closer to the workshop, initial leaders will be identified for each gr
 * Hiram Lopez
 * Nathan Nichols
 * Delio Jaramillo
-* Name
+* Ivan Soprunov
 
 
 ### Simplex Method
@@ -43,8 +42,8 @@ As we get closer to the workshop, initial leaders will be identified for each gr
 * Name
 * Name
 
-### Multiplication on Resolutions (?)
-* Francesca Gandini ?
+### Multiplication on Resolutions
+* Name
 * Name
 
 ### Numerical Certification (alpha-theory, interval arithmetic for certifying roots of polynomial systems)
