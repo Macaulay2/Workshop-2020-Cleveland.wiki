@@ -6,7 +6,7 @@ As we get closer to the workshop, initial leaders will be identified for each gr
 ### Invariants of Reductive Groups
 * Fred Galetto
 * Michael Perlman?
-* Ritvik Ramkumar
+* Ritvik Ramkumar?
 
 ### Algebraic Statistics
 * Marc Harkonen
