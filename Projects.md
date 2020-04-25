@@ -18,6 +18,7 @@ As we get closer to the workshop, initial leaders will be identified for each gr
 * Nathan Nichols
 * Delio Jaramillo
 * Ivan Soprunov
+* Matt Perkins
 
 
 ### Simplex Method
