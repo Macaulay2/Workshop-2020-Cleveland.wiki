@@ -4,7 +4,7 @@ _(Alphabetical order by last name)_
 * [Hiram López](https://academic.csuohio.edu/h_lopez/)
 * [Diane Maclagan](http://homepages.warwick.ac.uk/staff/D.Maclagan/)
 * [Michael Perlman](https://www3.nd.edu/~mperlman/)
+* [Mahrud Sayrafi](https://math.umn.edu/~mahrud)
 * [Gregory G. Smith](https://mast.queensu.ca/~ggsmith/)
 * [Branden Stone](https://people.hamilton.edu/bstone/index.html)
-* [Mahrud Sayrafi](https://math.umn.edu/~mahrud)
 
