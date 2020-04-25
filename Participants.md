@@ -1,5 +1,6 @@
 _(Alphabetical order by last name)_
 * [Fred Galetto](https://math.galetto.org/)
+* [Francesca Gandini] (https://sites.google.com/a/umich.edu/gandini/home)
 * [Courtney Gibbons](https://people.hamilton.edu/cgibbons/index.html)
 * [Hiram López](https://academic.csuohio.edu/h_lopez/)
 * [Diane Maclagan](http://homepages.warwick.ac.uk/staff/D.Maclagan/)
@@ -7,4 +8,5 @@ _(Alphabetical order by last name)_
 * [Mahrud Sayrafi](https://math.umn.edu/~mahrud)
 * [Gregory G. Smith](https://mast.queensu.ca/~ggsmith/)
 * [Branden Stone](https://people.hamilton.edu/bstone/index.html)
+
 
