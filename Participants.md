@@ -6,4 +6,5 @@ _(Alphabetical order by last name)_
 * [Michael Perlman](https://www3.nd.edu/~mperlman/)
 * [Gregory G. Smith](https://mast.queensu.ca/~ggsmith/)
 * [Branden Stone](https://people.hamilton.edu/bstone/index.html)
+* [Mahrud Sayrafi](https://math.umn.edu/~mahrud)
 
