@@ -16,6 +16,7 @@ As we get closer to the workshop, initial leaders will be identified for each gr
 * Hiram Lopez
 * Nathan Nichols
 * Delio Jaramillo
+* Name
 
 
 ### Simplex Method
