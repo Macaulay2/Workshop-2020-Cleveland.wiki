@@ -1,4 +1,5 @@
 _(Alphabetical order by last name)_
+* [Mary Barker](https://math.wustl.edu/people/mary-barker)
 * [Fred Galetto](https://math.galetto.org/)
 * [Francesca Gandini](https://sites.google.com/a/umich.edu/gandini/home)
 * [Courtney Gibbons](https://people.hamilton.edu/cgibbons/index.html)
