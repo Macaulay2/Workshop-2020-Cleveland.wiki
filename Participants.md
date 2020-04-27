@@ -6,6 +6,7 @@ _(Alphabetical order by last name)_
 * [Delio Jaramillo](djaramillo@math.cinvestav.mx)
 * [Hiram López](https://academic.csuohio.edu/h_lopez/)
 * [Diane Maclagan](http://homepages.warwick.ac.uk/staff/D.Maclagan/)
+* [Dylan Peifer](http://pi.math.cornell.edu/~djp282/)
 * [Michael Perlman](https://www3.nd.edu/~mperlman/)
 * [Ritvik Ramkumar](https://math.berkeley.edu/~ritvik/)
 * [Mahrud Sayrafi](https://math.umn.edu/~mahrud)
