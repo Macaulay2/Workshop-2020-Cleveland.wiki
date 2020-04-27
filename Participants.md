@@ -3,6 +3,7 @@ _(Alphabetical order by last name)_
 * [Fred Galetto](https://math.galetto.org/)
 * [Francesca Gandini](https://sites.google.com/a/umich.edu/gandini/home)
 * [Courtney Gibbons](https://people.hamilton.edu/cgibbons/index.html)
+* [Benjamin Hollering](https://benhollering.wordpress.ncsu.edu)
 * [Delio Jaramillo](djaramillo@math.cinvestav.mx)
 * [Hiram López](https://academic.csuohio.edu/h_lopez/)
 * [Diane Maclagan](http://homepages.warwick.ac.uk/staff/D.Maclagan/)
