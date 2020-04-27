@@ -16,6 +16,7 @@ Currently there is a single package dealing with statistics in Macaulay2, Markov
 * Marc Harkonen
 * Kisun Lee
 * Fatemeh Tarashi
+* Benjamin Hollering
 
 ### Coding Theory Computations
 Coding theory is a branch of information theory that was originally developed to reliably transmit information through a noisy communication channel. Interesting parameters, such as dimension and length , of certain families of codes are related to dimension and degree of certain algebraic varieties, which can be studied using methods of computational commutative algebra. Another important concept is the minimum distance, which is related to the number of errors that can be corrected when the information is transmitted. This notion was generalized to graded ideals in which allows to find lower bounds for minimum distance using Gröbner bases and Hilbert functions. The goal of this project is to review the existing literature for procedures and algorithms that can be coded and distributed as a package to streamline future computations in coding theory using Macaulay2. 
