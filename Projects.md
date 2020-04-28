@@ -40,9 +40,10 @@ The goal of this package is to develop functionality for using the simplex metho
 * Karl Schwede?
 * Michael Perlman?
 * Ritvik Ramkumar
+* Elise Walker?
 
-### Khovanski Basis
-* Name
+### Khovanskii Basis
+* Elise Walker
 * Name
 
 ### Splines
