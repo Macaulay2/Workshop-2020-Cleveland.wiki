@@ -9,6 +9,7 @@ Given a reductive group acting linearly on a polynomial ring, the ring of invari
 * Fred Galetto
 * Michael Perlman?
 * Ritvik Ramkumar?
+* Aida Maraj?
 
 ### Algebraic Statistics
 Currently there is a single package dealing with statistics in Macaulay2, Markov. This package constructs Markov ideals, arising from Bayesian networks in Statistics. Due to the development of Algebraic Statistics, a new package would be useful in order to consolidate and extend methods to calculate Maximum Likelihood Estimate degree for specific ideals and varieties; enhance and refine homotopy continuation methods for different parametrizations of statistical models. 
@@ -17,6 +18,7 @@ Currently there is a single package dealing with statistics in Macaulay2, Markov
 * Kisun Lee
 * Fatemeh Tarashi
 * Benjamin Hollering
+* Aida Maraj
 
 ### Coding Theory Computations
 Coding theory is a branch of information theory that was originally developed to reliably transmit information through a noisy communication channel. Interesting parameters, such as dimension and length , of certain families of codes are related to dimension and degree of certain algebraic varieties, which can be studied using methods of computational commutative algebra. Another important concept is the minimum distance, which is related to the number of errors that can be corrected when the information is transmitted. This notion was generalized to graded ideals in which allows to find lower bounds for minimum distance using Gröbner bases and Hilbert functions. The goal of this project is to review the existing literature for procedures and algorithms that can be coded and distributed as a package to streamline future computations in coding theory using Macaulay2. 
