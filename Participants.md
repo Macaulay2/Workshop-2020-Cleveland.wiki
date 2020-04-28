@@ -6,6 +6,7 @@ _(Alphabetical order by last name)_
 * [Benjamin Hollering](https://benhollering.wordpress.ncsu.edu)
 * [Delio Jaramillo](djaramillo@math.cinvestav.mx)
 * [Hiram López](https://academic.csuohio.edu/h_lopez/)
+* [Kisun Lee](http://people.math.gatech.edu/~klee669)
 * [Diane Maclagan](http://homepages.warwick.ac.uk/staff/D.Maclagan/)
 * [Aida Maraj](https://sites.google.com/view/aidamaraj/)
 * [Dylan Peifer](http://pi.math.cornell.edu/~djp282/)
