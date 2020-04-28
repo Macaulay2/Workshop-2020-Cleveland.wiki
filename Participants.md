@@ -13,6 +13,7 @@ _(Alphabetical order by last name)_
 * [Mahrud Sayrafi](https://math.umn.edu/~mahrud)
 * [Gregory G. Smith](https://mast.queensu.ca/~ggsmith/)
 * [Branden Stone](https://people.hamilton.edu/bstone/index.html)
+* [Elise Walker](https://www.math.tamu.edu/~walkere/)
 
 
 
