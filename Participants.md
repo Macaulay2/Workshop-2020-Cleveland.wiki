@@ -17,6 +17,5 @@ _(Alphabetical order by last name)_
 * [Gregory G. Smith](https://mast.queensu.ca/~ggsmith/)
 * [Branden Stone](https://people.hamilton.edu/bstone/index.html)
 * [Elise Walker](https://www.math.tamu.edu/~walkere/)
-
-
+* [Sarasij Maitra](https://people.virginia.edu/~sm3vg)
 
