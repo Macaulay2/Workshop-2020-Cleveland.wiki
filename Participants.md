@@ -5,6 +5,7 @@ _(Alphabetical order by last name)_
 * [Francesca Gandini](https://sites.google.com/a/umich.edu/gandini/home)
 * [Courtney Gibbons](https://people.hamilton.edu/cgibbons/index.html)
 * [Benjamin Hollering](https://benhollering.wordpress.ncsu.edu)
+* [Daoji Huang](http://pi.math.cornell.edu/~daojihuang/)
 * [Delio Jaramillo](djaramillo@math.cinvestav.mx)
 * [Hiram López](https://academic.csuohio.edu/h_lopez/)
 * [Kisun Lee](http://people.math.gatech.edu/~klee669)
