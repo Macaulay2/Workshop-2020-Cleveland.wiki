@@ -1,5 +1,6 @@
 _(Alphabetical order by last name)_
 * [Mary Barker](https://math.wustl.edu/people/mary-barker)
+* [Michael Burr](https://cecas.clemson.edu/~burr2/)
 * [Tim Duff](https://timduff35.github.io/timduff35/)
 * [Fred Galetto](https://math.galetto.org/)
 * [Francesca Gandini](https://sites.google.com/a/umich.edu/gandini/home)
@@ -19,4 +20,3 @@ _(Alphabetical order by last name)_
 * [Branden Stone](https://people.hamilton.edu/bstone/index.html)
 * [Elise Walker](https://www.math.tamu.edu/~walkere/)
 * [Sarasij Maitra](https://people.virginia.edu/~sm3vg)
-
