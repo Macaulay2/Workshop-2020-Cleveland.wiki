@@ -44,9 +44,12 @@ The goal of this package is to develop functionality for using the simplex metho
 * Ritvik Ramkumar
 * Elise Walker?
 * Mahrud Sayrafi
+* Michael Burr?
+* Name
 
 ### Khovanskii Basis
 * Elise Walker
+* Michael Burr?
 * Name
 
 ### Splines
@@ -64,4 +67,5 @@ The goal of this package is to develop functionality for using the simplex metho
 
 ### Numerical Certification (alpha-theory, interval arithmetic for certifying roots of polynomial systems)
 * Kisun Lee
+* Michael Burr?
 * Name
