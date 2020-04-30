@@ -50,7 +50,7 @@ The goal of this package is to develop functionality for using the simplex metho
 ### Khovanskii Basis
 * Elise Walker
 * Michael Burr?
-* Name
+* Tim Duff
 
 ### Splines
 * Name
