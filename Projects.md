@@ -29,7 +29,7 @@ Coding theory is a branch of information theory that was originally developed to
 * Delio Jaramillo
 * Ivan Soprunov
 * Matt Perkins
-
+* Eduardo Camps
 
 ### Simplex Method
 The goal of this package is to develop functionality for using the simplex method and other techniques for solving combinatorial optimization problems. Such problems arise frequently for many researchers who use Macaulay2 (in toric geometry or Boij-Söderberg theory, for example), and folding these functions into Macaulay2 would allow them to be more easily used by researchers. This package will also introduce functionality for solving Linear Programming problems in characteristic p. 
