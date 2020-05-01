@@ -1,7 +1,7 @@
 _(Alphabetical order by last name)_
 * [Mary Barker](https://math.wustl.edu/people/mary-barker)
 * [Michael Burr](https://cecas.clemson.edu/~burr2/)
-* [Eduardo Camps]
+* Eduardo Camps
 * [Tim Duff](https://timduff35.github.io/timduff35/)
 * [Fred Galetto](https://math.galetto.org/)
 * [Francesca Gandini](https://sites.google.com/a/umich.edu/gandini/home)
