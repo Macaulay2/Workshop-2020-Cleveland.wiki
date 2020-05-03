@@ -71,6 +71,6 @@ The goal of this package is to develop functionality for using the simplex metho
 * Michael Burr?
 * Name
 
-### Parametric Groebner Basis
+### Parametric Groebner Bases
 * Dylan Peifer
 * Daoji Huang
