@@ -47,7 +47,7 @@ The goal of this package is to develop functionality for using the simplex metho
 * Elise Walker?
 * Mahrud Sayrafi
 * Michael Burr?
-* Name
+* Sarasij Maitra
 
 ### Khovanskii Basis
 * Elise Walker
@@ -60,7 +60,7 @@ The goal of this package is to develop functionality for using the simplex metho
 
 ### Characteristic p, Frobenius
 * Karl Schwede
-* Name
+* Sarasij Maitra
 * Name
 
 ### Multiplication on Resolutions
@@ -75,3 +75,9 @@ The goal of this package is to develop functionality for using the simplex metho
 ### Parametric Groebner Bases
 * Dylan Peifer
 * Daoji Huang
+
+### Conductor for Non-Homogeneous rings
+* Sarasij Maitra
+
+### Checking Reflexivity of Ideals 
+* Sarasij Maitra 
