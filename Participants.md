@@ -16,6 +16,7 @@ _(Alphabetical order by last name)_
 * [Dylan Peifer](http://pi.math.cornell.edu/~djp282/)
 * [Michael Perlman](https://www3.nd.edu/~mperlman/)
 * [Ritvik Ramkumar](https://math.berkeley.edu/~ritvik/)
+* [Jose Israel Rodriguez](https://www.math.wisc.edu/~jose/)
 * [Mahrud Sayrafi](https://math.umn.edu/~mahrud)
 * [Gregory G. Smith](https://mast.queensu.ca/~ggsmith/)
 * [Branden Stone](https://people.hamilton.edu/bstone/index.html)
