@@ -11,6 +11,7 @@ Given a reductive group acting linearly on a polynomial ring, the ring of invari
 * Michael Perlman?
 * Ritvik Ramkumar?
 * Aida Maraj?
+* Thomas Yahl?
 
 ### Algebraic Statistics
 Currently there is a single package dealing with statistics in Macaulay2, Markov. This package constructs Markov ideals, arising from Bayesian networks in Statistics. Due to the development of Algebraic Statistics, a new package would be useful in order to consolidate and extend methods to calculate Maximum Likelihood Estimate degree for specific ideals and varieties; enhance and refine homotopy continuation methods for different parametrizations of statistical models. 
@@ -71,7 +72,7 @@ The goal of this package is to develop functionality for using the simplex metho
 ### Numerical Certification (alpha-theory, interval arithmetic for certifying roots of polynomial systems)
 * Kisun Lee
 * Michael Burr?
-* Name
+* Thomas Yahl
 
 ### Parametric Groebner Bases
 * Dylan Peifer
