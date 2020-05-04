@@ -22,4 +22,5 @@ _(Alphabetical order by last name)_
 * [Branden Stone](https://people.hamilton.edu/bstone/index.html)
 * [Fatemeh Tarashi](https://www.linkedin.com/in/fatemehtarashi/)
 * [Elise Walker](https://www.math.tamu.edu/~walkere/)
+* [Rachel Webb](https://sites.google.com/view/rachel-webb)
 * [Sarasij Maitra](https://people.virginia.edu/~sm3vg)
