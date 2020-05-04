@@ -48,6 +48,7 @@ The goal of this package is to develop functionality for using the simplex metho
 * Mahrud Sayrafi
 * Michael Burr?
 * Sarasij Maitra
+* Rachel Webb
 
 ### Khovanskii Basis
 * Elise Walker
