@@ -55,6 +55,7 @@ The goal of this package is to develop functionality for using the simplex metho
 * Elise Walker
 * Michael Burr?
 * Tim Duff
+* Kisun Lee?
 
 ### Splines
 * Name
