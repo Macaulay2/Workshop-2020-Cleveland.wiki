@@ -6,8 +6,8 @@ As we get closer to the workshop, initial leaders will be identified for each gr
 ### Invariants of Reductive Groups
 Given a reductive group acting linearly on a polynomial ring, the ring of invariants is a finitely generated algebra. One may wish to find an explicit generating set for a ring of invariants, compute its Hilbert series, or provide bounds on the degrees of the generators. The Macaulay2 package InvariantRing implements algorithms for finite groups. This project will focus on implementing some of the available algorithms for reductive groups; this includes the general algorithm of Derksen-Kemper, as well as more specialized algorithms for tori, Hilbert series, and Reynolds operators of semisimple groups. 
 
-* Fred Galetto (Leader)
-* Francesca Gandini
+* Francesca Gandini (Leader)
+* Fred Galetto
 * Michael Perlman?
 * Ritvik Ramkumar?
 * Aida Maraj?
