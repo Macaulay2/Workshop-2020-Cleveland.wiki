@@ -55,6 +55,7 @@ Coding theory is a branch of information theory that was originally developed to
 
 ### Numerical Algebraic Geometry
 * Anton Leykin (Leader)
+* Justin Chen
 * Kelly Maluccio
 * Leah Gold
 * Hasan Mahmood
@@ -84,8 +85,8 @@ A package for interacting with Toric Quiver Varieties and the associated flow po
 
 
 ### Fast Linear Algebra
+FastLinAlg is a for computing (applications of) function field linear algebra more quickly in certain settings. This package needs some development as it is still experimental. It provides functionality for doing certain linear algebra operations in function fields quickly. 
 * Karl Schwede (Leader)
-* Justin Chen
 * Zhan Jiang
 * Jay White
 * Thai Nguyen
