@@ -7,12 +7,13 @@ As we get closer to the workshop, initial leaders will be identified for each gr
 Given a reductive group acting linearly on a polynomial ring, the ring of invariants is a finitely generated algebra. One may wish to find an explicit generating set for a ring of invariants, compute its Hilbert series, or provide bounds on the degrees of the generators. The Macaulay2 package InvariantRing implements algorithms for finite groups. This project will focus on implementing some of the available algorithms for reductive groups; this includes the general algorithm of Derksen-Kemper, as well as more specialized algorithms for tori, Hilbert series, and Reynolds operators of semisimple groups. 
 
 * Francesca Gandini (Leader)
+* Michael Perlman 
 * Fred Galetto
-* Michael Perlman?
-* Ritvik Ramkumar?
-* Aida Maraj?
-* Thomas Yahl?
 * Luigi Ferraro
+* Ritvik Ramkumar (?)
+* Aida Maraj (?)
+* Thomas Yahl (?)
+
 
 ### Algebraic Statistics
 Currently there is a single package dealing with statistics in Macaulay2, Markov. This package constructs Markov ideals, arising from Bayesian networks in Statistics. Due to the development of Algebraic Statistics, a new package would be useful in order to consolidate and extend methods to calculate Maximum Likelihood Estimate degree for specific ideals and varieties; enhance and refine homotopy continuation methods for different parametrizations of statistical models. 
@@ -34,46 +35,39 @@ Coding theory is a branch of information theory that was originally developed to
 * Matt Perkins
 * Eduardo Camps
 
-### Simplex Method
-The goal of this package is to develop functionality for using the simplex method and other techniques for solving combinatorial optimization problems. Such problems arise frequently for many researchers who use Macaulay2 (in toric geometry or Boij-Söderberg theory, for example), and folding these functions into Macaulay2 would allow them to be more easily used by researchers. This package will also introduce functionality for solving Linear Programming problems in characteristic p. 
 
-* Name
-* Name
-
-### Toric Varieties (and Toric Vector Bundles?)
-* Gregory G. Smith
+### Toric Vector Bundles
+* Gregory G. Smith (Leader)
 * Diane Maclagan
-* Karl Schwede?
-* Michael Perlman?
 * Ritvik Ramkumar
-* Elise Walker?
 * Mahrud Sayrafi
-* Michael Burr?
 * Sarasij Maitra
 * Rachel Webb
+* Karl Schwede (?)
+* Michael Perlman (?)
+* Elise Walker (?)
+* Michael Burr (?)
+
+### Numerical Algebraic Geometry
+* Anton Leykin (Leader)
+* 
 
 ### Khovanskii Basis
 * Elise Walker
-* Michael Burr?
 * Tim Duff
-* Kisun Lee?
+* Michael Burr (?)
+* Kisun Lee (?)
 
-### Splines
-* Name
-* Name
 
 ### Characteristic p, Frobenius
 * Karl Schwede
 * Sarasij Maitra
 * Name
 
-### Multiplication on Resolutions
-* Name
-* Name
 
 ### Numerical Certification (alpha-theory, interval arithmetic for certifying roots of polynomial systems)
 * Kisun Lee
-* Michael Burr?
+* Michael Burr (?)
 * Thomas Yahl
 
 ### Parametric Groebner Bases
