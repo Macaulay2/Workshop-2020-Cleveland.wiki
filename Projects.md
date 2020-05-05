@@ -12,7 +12,7 @@ Given a reductive group acting linearly on a polynomial ring, the ring of invari
 * Luigi Ferraro
 * Matthew Mastroeni
 * Hang Huang
-
+* Ha Thi Thu Hien
 
 
 ### Algebraic Statistics
@@ -24,13 +24,13 @@ Currently there is a single package dealing with statistics in Macaulay2, Markov
 * Benjamin Hollering
 * Aida Maraj
 * Joseph Skelton
-* Kelly Maluccio
+
 
 
 ### Coding Theory Computations
 Coding theory is a branch of information theory that was originally developed to reliably transmit information through a noisy communication channel. Interesting parameters, such as dimension and length , of certain families of codes are related to dimension and degree of certain algebraic varieties, which can be studied using methods of computational commutative algebra. Another important concept is the minimum distance, which is related to the number of errors that can be corrected when the information is transmitted. This notion was generalized to graded ideals in which allows to find lower bounds for minimum distance using Gröbner bases and Hilbert functions. The goal of this project is to review the existing literature for procedures and algorithms that can be coded and distributed as a package to streamline future computations in coding theory using Macaulay2. 
 
-* Hiram López
+* Hiram López (Leader)
 * Nathan Nichols
 * Delio Jaramillo
 * Ivan Soprunov
@@ -55,8 +55,8 @@ Coding theory is a branch of information theory that was originally developed to
 
 ### Numerical Algebraic Geometry
 * Anton Leykin (Leader)
+* Kelly Maluccio
 * Leah Gold
-* Ha Thi Thu Hien
 * Hasan Mahmood
 
 
@@ -65,6 +65,7 @@ A package that uses external optimization software (SCIP) to speed up some algeb
 * Lily Silverstein (Leader)
 * Radoslav Zlatev
 * Nathaniel Welty
+* Courtney Gibbons
 
 
 ### Toric Quiver Varieties
@@ -77,13 +78,12 @@ A package for interacting with Toric Quiver Varieties and the associated flow po
 
 
 ### Khovanskii Basis
+* Michael Burr (Leader)
 * Elise Walker
 * Tim Duff
-* Michael Burr
 
 
-
-### Characteristic p, Frobenius
+### Fast Linear Algebra
 * Karl Schwede (Leader)
 * Justin Chen
 * Zhan Jiang
@@ -95,7 +95,7 @@ A package for interacting with Toric Quiver Varieties and the associated flow po
 
 
 ### Numerical Certification (alpha-theory, interval arithmetic for certifying roots of polynomial systems)
-* Kisun Lee
+* Kisun Lee (Leader)
 * Thomas Yahl
 
 ### Parametric Groebner Bases
