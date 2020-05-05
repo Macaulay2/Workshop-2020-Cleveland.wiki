@@ -10,72 +10,101 @@ Given a reductive group acting linearly on a polynomial ring, the ring of invari
 * Michael Perlman 
 * Fred Galetto
 * Luigi Ferraro
-* Ritvik Ramkumar (?)
-* Aida Maraj (?)
-* Thomas Yahl (?)
+* Matthew Mastroeni
+* Hang Huang
+
 
 
 ### Algebraic Statistics
 Currently there is a single package dealing with statistics in Macaulay2, Markov. This package constructs Markov ideals, arising from Bayesian networks in Statistics. Due to the development of Algebraic Statistics, a new package would be useful in order to consolidate and extend methods to calculate Maximum Likelihood Estimate degree for specific ideals and varieties; enhance and refine homotopy continuation methods for different parametrizations of statistical models. 
 
-* Marc Harkonen
-* Kisun Lee
+* Jose Israel Rodriguez (Leader)
+* Marc Harkonen (Leader)
 * Fatemeh Tarashi
 * Benjamin Hollering
 * Aida Maraj
-* Jose Israel Rodriguez
+* Joseph Skelton
+* Kelly Maluccio
+
 
 ### Coding Theory Computations
 Coding theory is a branch of information theory that was originally developed to reliably transmit information through a noisy communication channel. Interesting parameters, such as dimension and length , of certain families of codes are related to dimension and degree of certain algebraic varieties, which can be studied using methods of computational commutative algebra. Another important concept is the minimum distance, which is related to the number of errors that can be corrected when the information is transmitted. This notion was generalized to graded ideals in which allows to find lower bounds for minimum distance using Gröbner bases and Hilbert functions. The goal of this project is to review the existing literature for procedures and algorithms that can be coded and distributed as a package to streamline future computations in coding theory using Macaulay2. 
 
-* Hiram Lopez
+* Hiram López
 * Nathan Nichols
 * Delio Jaramillo
 * Ivan Soprunov
 * Matt Perkins
 * Eduardo Camps
+* Asiyeh Rafieipour
+* German Vera Martínez
+* Henry Chimal Dzul
+* Taylor Ball
 
 
 ### Toric Vector Bundles
 * Gregory G. Smith (Leader)
-* Diane Maclagan
+* Diane Maclagan (Leader)
 * Ritvik Ramkumar
 * Mahrud Sayrafi
-* Sarasij Maitra
 * Rachel Webb
-* Karl Schwede (?)
-* Michael Perlman (?)
-* Elise Walker (?)
-* Michael Burr (?)
+* Jay Yang
+* Matthew Faust
+
+
 
 ### Numerical Algebraic Geometry
 * Anton Leykin (Leader)
-* 
+* Leah Gold
+* Ha Thi Thu Hien
+* Hasan Mahmood
+
+
+### M2 and SCIP, Optimizing Code
+A package that uses external optimization software (SCIP) to speed up some algebraic computations in M2, and add some additional functions related to enumerating monomial ideals with particular properties (fixed Hilbert function, Betti numbers, etc.). 
+* Lily Silverstein (Leader)
+* Radoslav Zlatev
+* Nathaniel Welty
+
+
+### Toric Quiver Varieties
+A package for interacting with Toric Quiver Varieties and the associated flow polytopes.
+* Mary Barker (Leader)
+* Gwyneth Whieldon
+* Erika Pirnes
+* Maryam Nowroozi
+* Sankhaneel Bisui
+
 
 ### Khovanskii Basis
 * Elise Walker
 * Tim Duff
-* Michael Burr (?)
-* Kisun Lee (?)
+* Michael Burr
+
 
 
 ### Characteristic p, Frobenius
-* Karl Schwede
+* Karl Schwede (Leader)
+* Justin Chen
+* Zhan Jiang
+* Jay White
+* Thai Nguyen
 * Sarasij Maitra
-* Name
+* Andrew Tawfeek
+
 
 
 ### Numerical Certification (alpha-theory, interval arithmetic for certifying roots of polynomial systems)
 * Kisun Lee
-* Michael Burr (?)
 * Thomas Yahl
 
 ### Parametric Groebner Bases
-* Dylan Peifer
+* Dylan Peifer (Leader)
 * Daoji Huang
 
-### Conductor for Non-Homogeneous rings
-* Sarasij Maitra
+
+<!-- ### Conductor for Non-Homogeneous rings
+Sarasij Maitra
 
 ### Checking Reflexivity of Ideals 
-* Sarasij Maitra 
+Sarasij Maitra  -->
