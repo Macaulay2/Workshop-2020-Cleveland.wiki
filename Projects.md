@@ -47,7 +47,6 @@ Coding theory is a branch of information theory that was originally developed to
 * Diane Maclagan (Leader)
 * Ritvik Ramkumar
 * Mahrud Sayrafi
-* Rachel Webb
 * Jay Yang
 * Matthew Faust
 
@@ -76,6 +75,7 @@ A package for interacting with Toric Quiver Varieties and the associated flow po
 * Erika Pirnes
 * Maryam Nowroozi
 * Sankhaneel Bisui
+* Rachel Webb
 
 
 ### Khovanskii Basis
