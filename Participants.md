@@ -25,3 +25,4 @@ _(Alphabetical order by last name)_
 * [Elise Walker](https://www.math.tamu.edu/~walkere/)
 * [Rachel Webb](https://sites.google.com/view/rachel-webb)
 * [Sarasij Maitra](https://people.virginia.edu/~sm3vg)
+* [Jay Yang](https://www-users.math.umn.edu/~jkyang/)
