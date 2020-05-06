@@ -43,13 +43,12 @@ Coding theory is a branch of information theory that was originally developed to
 
 
 ### Toric Vector Bundles
-* Gregory G. Smith (Leader)
+* Matthew Faust
 * Diane Maclagan (Leader)
 * Ritvik Ramkumar
 * Mahrud Sayrafi
+* Gregory G. Smith (Leader)
 * Jay Yang
-* Matthew Faust
-
 
 
 ### Numerical Algebraic Geometry
