@@ -40,7 +40,6 @@ Coding theory is a branch of information theory that was originally developed to
 * German Vera Martínez
 * Henry Chimal Dzul
 * Taylor Ball
-* Andrew Tawfeek
 
 
 ### Toric Vector Bundles
@@ -92,6 +91,7 @@ FastLinAlg is a for computing (applications of) function field linear algebra mo
 * Jay White
 * Thai Nguyen
 * Sarasij Maitra
+* Andrew Tawfeek
 
 
 
