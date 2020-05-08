@@ -47,6 +47,7 @@ Coding theory is a branch of information theory that was originally developed to
 * Ritvik Ramkumar
 * Mahrud Sayrafi
 * Gregory G. Smith (Leader)
+* Rachel Webb
 * Jay Yang
 
 
@@ -71,12 +72,12 @@ A package that uses external optimization software (SCIP) to speed up some algeb
 
 <!-- ### Toric Quiver Varieties
 A package for interacting with Toric Quiver Varieties and the associated flow polytopes.
-* Mary Barker (Leader) *
+* Mary Barker (Leader) 
 * Erika Pirnes *
 * Maryam Nowroozi *
-* Sankhaneel Bisui *
-* Rachel Webb *
-* Gwyneth Whieldon * -->
+* Sankhaneel Bisui 
+* Rachel Webb 
+* Gwyneth Whieldon  -->
 
 
 ### Khovanskii Basis
@@ -88,6 +89,7 @@ A package for interacting with Toric Quiver Varieties and the associated flow po
 ### Fast Linear Algebra
 FastLinAlg is a for computing (applications of) function field linear algebra more quickly in certain settings. This package needs some development as it is still experimental. It provides functionality for doing certain linear algebra operations in function fields quickly. 
 * Mary Barker
+* Sankhaneel Bisui
 * Zhan Jiang
 * Sarasij Maitra
 * Thai Nguyen
