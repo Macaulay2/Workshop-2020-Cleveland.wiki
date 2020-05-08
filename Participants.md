@@ -15,7 +15,6 @@ _(Alphabetical order by last name)_
 * [Diane Maclagan](http://homepages.warwick.ac.uk/staff/D.Maclagan/)
 * [Aida Maraj](https://sites.google.com/view/aidamaraj/)
 * [Dylan Peifer](http://pi.math.cornell.edu/~djp282/)
-* [Michael Perlman](https://www3.nd.edu/~mperlman/)
 * [Ritvik Ramkumar](https://math.berkeley.edu/~ritvik/)
 * [Jose Israel Rodriguez](https://www.math.wisc.edu/~jose/)
 * [Mahrud Sayrafi](https://math.umn.edu/~mahrud)
