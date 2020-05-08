@@ -74,7 +74,7 @@ A package that uses external optimization software (SCIP) to speed up some algeb
 <!-- ### Toric Quiver Varieties
 A package for interacting with Toric Quiver Varieties and the associated flow polytopes.
 * Mary Barker (Leader) 
-* Erika Pirnes *
+* Erika Pirnes 
 * Maryam Nowroozi *
 * Sankhaneel Bisui 
 * Rachel Webb 
