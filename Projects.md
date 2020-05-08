@@ -8,7 +8,6 @@ Given a reductive group acting linearly on a polynomial ring, the ring of invari
 * Luigi Ferraro
 * Fred Galetto
 * Francesca Gandini (Leader)
-* Ha Thi Thu Hien
 * Hang Huang
 * Matthew Mastroeni 
 
@@ -43,6 +42,7 @@ Coding theory is a branch of information theory that was originally developed to
 ### Toric Vector Bundles
 * Matthew Faust
 * Diane Maclagan (Leader)
+* Maryam Nowroozi 
 * Erika Pirnes
 * Ritvik Ramkumar
 * Mahrud Sayrafi
@@ -72,12 +72,12 @@ A package that uses external optimization software (SCIP) to speed up some algeb
 
 <!-- ### Toric Quiver Varieties
 A package for interacting with Toric Quiver Varieties and the associated flow polytopes.
-* Mary Barker (Leader) 
-* Erika Pirnes 
-* Maryam Nowroozi *
-* Sankhaneel Bisui 
-* Rachel Webb 
-* Gwyneth Whieldon  -->
+Mary Barker (Leader) 
+Erika Pirnes 
+Maryam Nowroozi 
+Sankhaneel Bisui 
+Rachel Webb 
+Gwyneth Whieldon  -->
 
 
 ### Khovanskii Basis
