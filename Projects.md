@@ -10,6 +10,7 @@ Given a reductive group acting linearly on a polynomial ring, the ring of invari
 * Francesca Gandini (Leader)
 * Hang Huang
 * Matthew Mastroeni 
+* Xianglong Ni
 
 
 
