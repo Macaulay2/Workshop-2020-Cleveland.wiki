@@ -2,6 +2,7 @@ _(Alphabetical order by last name)_
 * [Mary Barker](https://math.wustl.edu/people/mary-barker)
 * [Michael Burr](https://cecas.clemson.edu/~burr2/)
 * Eduardo Camps
+* [Henry Chimal-Dzul](https://sites.google.com/site/henrychimal/home)
 * [Tim Duff](https://timduff35.github.io/timduff35/)
 * [Luigi Ferraro](http://users.wfu.edu/ferrarl/)
 * [Fred Galetto](https://math.galetto.org/)
