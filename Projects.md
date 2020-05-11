@@ -40,7 +40,7 @@ Coding theory is a branch of information theory that was originally developed to
 * Gwyneth Whieldon (Leader)
 
 
-### Toric Vector Bundles
+### Toric Varieties and Toric Vector Bundles
 * Matthew Faust
 * Diane Maclagan (Leader)
 * Maryam Nowroozi 
