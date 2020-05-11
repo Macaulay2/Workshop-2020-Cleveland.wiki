@@ -26,6 +26,7 @@ _(Alphabetical order by last name)_
 * [Fatemeh Tarashi](https://www.linkedin.com/in/fatemehtarashi/)
 * [Elise Walker](https://www.math.tamu.edu/~walkere/)
 * [Rachel Webb](https://sites.google.com/view/rachel-webb)
+* Jay White
 * [Sarasij Maitra](https://people.virginia.edu/~sm3vg)
 * [Jay Yang](https://www-users.math.umn.edu/~jkyang/)
 * Hang Huang
