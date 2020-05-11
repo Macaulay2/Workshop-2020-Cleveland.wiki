@@ -1,0 +1,1 @@
+Want to review the git tutorial slides? Here they are: [https://slides.com/crgibbons/contributing-to-macaulay2-with-git](https://slides.com/crgibbons/contributing-to-macaulay2-with-git)
