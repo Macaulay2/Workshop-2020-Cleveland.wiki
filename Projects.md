@@ -95,6 +95,7 @@ FastLinAlg is a for computing (applications of) function field linear algebra mo
 * Zhan Jiang
 * Sarasij Maitra
 * Thai Nguyen
+* Andrew Tawfeek
 * Karl Schwede (Leader)
 
 
