@@ -67,6 +67,7 @@ A package that uses external optimization software (SCIP) to speed up some algeb
 * Courtney Gibbons
 * Lily Silverstein (Leader)
 * Nathaniel Welty
+* Jay White
 * Radoslav Zlatev
 
 
@@ -95,7 +96,6 @@ FastLinAlg is a for computing (applications of) function field linear algebra mo
 * Sarasij Maitra
 * Thai Nguyen
 * Karl Schwede (Leader)
-* Jay White
 
 
 
