@@ -53,10 +53,9 @@ Coding theory is a branch of information theory that was originally developed to
 
 
 ### Numerical Algebraic Geometry
-* Justin Chen
+* Justin Chen (Leader)
 * Leah Gold
 * Anton Leykin (Leader)
-* Hasan Mahmood
 * Kelly Maluccio
 
 
