@@ -1,6 +1,8 @@
 Want to review the git tutorial slides? Here they are on slides.com: [https://slides.com/crgibbons/contributing-to-macaulay2-with-git](https://slides.com/crgibbons/contributing-to-macaulay2-with-git)
 
-Meanwhile, here are some useful commands:
+You'll find a copy of the slides in this repository in the folder `misc/`: [https://github.com/Macaulay2/Workshop-2020-Cleveland/blob/master/misc/contributing-to-macaulay2-with-git.pdf](https://github.com/Macaulay2/Workshop-2020-Cleveland/blob/master/misc/contributing-to-macaulay2-with-git.pdf)
+
+## Useful Commands:
 
 - `git clone https://github.com/Macaulay2/Workshop-2020-Cleveland.git` 
 clones the workshop repository; effectively, it creates a local copy on your filesystem.  You should run this command in the folder you want to contain the "Workshop-2020-Cleveland" folder.
