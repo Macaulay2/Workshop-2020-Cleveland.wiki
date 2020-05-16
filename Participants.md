@@ -17,7 +17,7 @@ _(Alphabetical order by last name)_
 * [Aida Maraj](https://sites.google.com/view/aidamaraj/)
 * [Dylan Peifer](http://pi.math.cornell.edu/~djp282/)
 * Matthew Perkins
-* Erika Pirnes
+* [Erika Pirnes](https://sites.google.com/view/erikapirnes)
 * [Ritvik Ramkumar](https://math.berkeley.edu/~ritvik/)
 * [Jose Israel Rodriguez](https://www.math.wisc.edu/~jose/)
 * [Mahrud Sayrafi](https://math.umn.edu/~mahrud)
