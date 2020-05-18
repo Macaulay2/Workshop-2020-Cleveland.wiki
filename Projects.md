@@ -98,15 +98,13 @@ FastLinAlg is a for computing (applications of) function field linear algebra mo
 * Karl Schwede (Leader)
 
 
-
-
-
-
 ### Numerical Certification (alpha-theory, interval arithmetic for certifying roots of polynomial systems)
 * Kisun Lee (Leader)
 * Thomas Yahl
 
-### Parametric Groebner Bases
+
+### Bug Hunting
+There are many unaddressed issues on Macaulay2's (issue page)[https://github.com/Macaulay2/M2/issues]. This group will work on understanding and fixing issues, with the goal of contributing pull requests to the main Macaulay2 repository.
 * Daoji Huang
 * Dylan Peifer (Leader)
 
