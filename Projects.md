@@ -65,8 +65,8 @@ Coding theory is a branch of information theory that was originally developed to
 A package that uses external optimization software (SCIP) to speed up some algebraic computations in M2, and add some additional functions related to enumerating monomial ideals with particular properties (fixed Hilbert function, Betti numbers, etc.). 
 * Courtney Gibbons
 * Lily Silverstein (Leader)
-<!-- * Nathaniel Welty -->
 * Jay White
+<!-- * Nathaniel Welty -->
 <!-- * Radoslav Zlatev -->
 
 
