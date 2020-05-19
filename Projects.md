@@ -34,8 +34,8 @@ Coding theory is a branch of information theory that was originally developed to
 * German Vera Martínez
 * Nathan Nichols
 * Matt Perkins
-* Asiyeh Rafieipour
 * Ivan Soprunov
+* Branden Stone (Leader)
 * Gwyneth Whieldon (Leader)
 
 
