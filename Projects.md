@@ -17,11 +17,10 @@ Given a reductive group acting linearly on a polynomial ring, the ring of invari
 ### Algebraic Statistics
 Currently there is a single package dealing with statistics in Macaulay2, Markov. This package constructs Markov ideals, arising from Bayesian networks in Statistics. Due to the development of Algebraic Statistics, a new package would be useful in order to consolidate and extend methods to calculate Maximum Likelihood Estimate degree for specific ideals and varieties; enhance and refine homotopy continuation methods for different parametrizations of statistical models. 
 * Marc Harkonen (Leader)
-* Benjamin Hollering
+* Benjamin Hollering 
 * Aida Maraj
 * Jose Israel Rodriguez (Leader)
 * Joseph Skelton
-* Branden Stone
 * Fatemeh Tarashi
 
 
