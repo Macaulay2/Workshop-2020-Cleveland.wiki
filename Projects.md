@@ -40,7 +40,7 @@ Coding theory is a branch of information theory that was originally developed to
 
 
 ### Toric Varieties 
-Refining and developing methods for working with toric maps and doing intersection theory calculations
+Refining and developing methods for working with toric maps and doing intersection theory calculations.  We anticipate that these advancements will be incorporated into the NormalToricVarieties package.
 * Matthew Faust
 * Diane Maclagan (Leader)
 * Maryam Nowroozi 
