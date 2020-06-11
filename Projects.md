@@ -21,7 +21,7 @@ Currently there is a single package dealing with statistics in Macaulay2, Markov
 * Aida Maraj
 * Jose Israel Rodriguez (Leader)
 * Joseph Skelton
-* Fatemeh Tarashi
+* Fatemeh Tarashi Kashani
 
 
 ### Coding Theory Computations
