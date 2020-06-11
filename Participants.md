@@ -24,7 +24,7 @@ _(Alphabetical order by last name)_
 * [Gregory G. Smith](https://mast.queensu.ca/~ggsmith/)
 * [Ivan Soprunov](https://academic.csuohio.edu/soprunov_i/)
 * [Branden Stone](https://people.hamilton.edu/bstone/index.html)
-* [Fatemeh Tarashi](https://www.linkedin.com/in/fatemehtarashi/)
+* [Fatemeh Tarashi Kashani](https://www.linkedin.com/in/fatemehtarashi/)
 * [Elise Walker](https://www.math.tamu.edu/~walkere/)
 * [Rachel Webb](https://sites.google.com/view/rachel-webb)
 * Jay White
